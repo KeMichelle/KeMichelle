@@ -27,24 +27,3 @@ i care about:
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,figma,git" />
 </p>
-
----
-
-## 🌷 current focus
-
-- photographer portfolio websites  
-- creative freelance projects  
-- improving UI/UX craft  
-
----
-
-## 💌 contact
-
-open for freelance collaborations  
-portfolio • small businesses • creatives 🤍
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOURUSERNAME&show_icons=true&theme=rose_pine&hide_border=true" height="140"/>
-</p>
